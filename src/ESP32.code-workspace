@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../ESP32"
+		},
+		{
+			"name": "Esp32sensor",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
